@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>BIENVENIDO AL BLOG</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English+SC&family=Inter:wght@400;500;600;700;800&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<div class="aurora aurora-one"></div>
+	<div class="aurora aurora-two"></div>
+	<div class="aurora aurora-three"></div>
+
+	<header class="topbar">
+		<div>
+			<p class="eyebrow">inicio</p>
+			<h1>BIENVENIDO</h1>
+		</div>
+		<nav>
+			<a class="active" href="index.html">Inicio</a>
+			<a href="concepto.html">Concepto</a>
+			<a href="escenas.html">Escenas</a>
+			<a href="performance.html">Performance</a>
+			<a href="join.html">Join</a>
+			<a href="accesos.html">Accesos</a>
+		</nav>
+	</header>
+
+	<main class="home-shell">
+		<div id="snow" aria-hidden="true"></div>
+		<section class="home-card">
+			<h2>Arirang</h2>
+			<p>Elige una pestaña para entrar a concepto, escenas, performance, join o accesos.</p>
+			<div class="bg-audio">
+				<label for="bg-url">Presentación — canción de fondo</label>
+				<div class="bg-audio-row">
+					<input id="bg-url" type="url" placeholder="Pega URL de .mp3/.ogg aquí (ej: https://...)">
+					<button id="bg-load" class="button ghost">Cargar y reproducir</button>
+					<button id="bg-toggle" class="button">Play</button>
+				</div>
+				<p class="small muted">La canción se reproducirá en segundo plano en esta pestaña. Pega un enlace directo a un archivo de audio público.</p>
+				<audio id="bg-audio" preload="none"></audio>
+			</div>
+			<div class="page-tabs">
+				<a class="active" href="index.html">Inicio</a>
+				<a href="concepto.html">Concepto</a>
+				<a href="escenas.html">Escenas</a>
+				<a href="performance.html">Performance</a>
+				<a href="join.html">Join</a>
+				<a href="accesos.html">Accesos</a>
+			</div>
+		</section>
+	</main>
+
+	<script>
+	// Set default background audio for Inicio if none saved
+	(function(){
+		const key = 'arirang_bg_audio';
+		const defaultUrl = 'https://youtu.be/UvHLVuZAweM?si=VZR6_BMr2rkN_l_u';
+		try {
+			if (!localStorage.getItem(key)) localStorage.setItem(key, defaultUrl);
+		} catch (e) { console.warn('Could not set default bg audio', e); }
+	})();
+	</script>
+	<script src="js.js"></script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Join | Album Arirang</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English+SC&family=Inter:wght@400;500;600;700;800&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<div class="aurora aurora-one"></div>
+	<div class="aurora aurora-two"></div>
+	<div class="aurora aurora-three"></div>
+
+	<header class="topbar">
+		<div>
+			<p class="eyebrow">join</p>
+			<h1>Album Arirang</h1>
+		</div>
+		<nav>
+			<a href="index.html">Inicio</a>
+			<a href="concepto.html">Concepto</a>
+			<a href="escenas.html">Escenas</a>
+			<a href="performance.html">Performance</a>
+			<a class="active" href="join.html">Join</a>
+			<a href="accesos.html">Accesos</a>
+		</nav>
+	</header>
+
+	<main class="page-main">
+		<section class="newsletter reveal">
+			<div>
+				<p class="eyebrow">join the era</p>
+				<h3>Vota por una canción</h3>
+				<p>WHAT'S YOUR LOVE SONG?</p>
+			</div>
+			<form class="newsletter-form" id="newsletter-form">
+				<input type="text" id="join-name" name="name" placeholder="Tu nombre">
+				<input type="email" id="join-email" name="email" placeholder="Tu correo (opcional)">
+				<div class="survey" id="join-survey" aria-hidden="true">
+					<label for="favorite" class="survey-title">My Love Song Is</label>
+					<input type="text" id="favorite" name="favorite" placeholder="My Love Song Is...">
+					<div class="star-rating" aria-hidden="false">
+						<input type="radio" id="star5" name="rating" value="5"><label for="star5" title="5 stars">★</label>
+						<input type="radio" id="star4" name="rating" value="4"><label for="star4" title="4 stars">★</label>
+						<input type="radio" id="star3" name="rating" value="3"><label for="star3" title="3 stars">★</label>
+						<input type="radio" id="star2" name="rating" value="2"><label for="star2" title="2 stars">★</label>
+						<input type="radio" id="star1" name="rating" value="1"><label for="star1" title="1 star">★</label>
+					</div>
+					<label for="mood">¿Por qué te gusta? (opcional)</label>
+					<textarea id="mood" name="mood" placeholder="Cuéntanos en pocas palabras"></textarea>
+				</div>
+				<button type="submit" class="button primary">VOTAR</button>
+				<p class="newsletter-feedback" aria-live="polite"></p>
+			</form>
+		</section>
+	</main>
+
+	<script src="js.js"></script>
+</body>
+</html>
